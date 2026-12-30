@@ -1,4 +1,4 @@
-# novel_agent
+```text
 novel_agent/
 ├── __init__.py
 ├── models.py
@@ -11,3 +11,4 @@ novel_agent/
 ├── cli.py
 └── ui.py
 pyproject.toml
+```
